@@ -1,0 +1,89 @@
+/* ========== GLOBAL RESET ========== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* =============================
+   1. STYLE CHO THẺ NỘI DUNG .content
+   ============================= */
+.content {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.1rem;
+    padding: 1rem;
+}
+
+/* =============================
+   2. STYLE CHO HEADER
+   ============================= */
+header {
+    background-color: #004d80;
+    color: white;
+    padding: 1rem;
+}
+
+/* =============================
+   3. STYLE CHO NAV
+   ============================= */
+nav {
+    background-color: #cce7ff;
+    padding: 0.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #003355;
+    font-weight: bold;
+}
+
+/* =============================
+   4. STYLE CHO MAIN
+   ============================= */
+main {
+    background-color: #f5f9ff;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+/* =============================
+   5. STYLE CHO FOOTER
+   ============================= */
+footer {
+    background-color: #003355;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 1rem;
+}
+
+/* =============================
+   6. STYLE CHO LI
+   ============================= */
+li {
+    display: inline-block;
+    width: auto;
+}
+
+/* =============================
+   7. STYLE CHO H1
+   ============================= */
+h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: #003355;
+    margin-bottom: 1rem;
+}
+
+/* =============================
+   8. STYLE CHO P
+   ============================= */
+p {
+    line-height: 1.6;
+}
